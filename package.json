@@ -1,0 +1,36 @@
+{
+    "name": "@xepeng/auth",
+    "version": "1.0.0",
+    "description": "Core OAuth 2.0 PKCE client library for Xepeng",
+    "main": "./dist/index.js",
+    "module": "./dist/index.mjs",
+    "types": "./dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+        "dev": "tsup src/index.ts --format cjs,esm --dts --watch --clean",
+        "lint": "eslint src"
+    },
+    "keywords": [
+        "oauth",
+        "pkce",
+        "auth",
+        "xepeng"
+    ],
+    "author": "Xepeng Team",
+    "license": "MIT",
+    "devDependencies": {
+        "tsup": "^8.0.0",
+        "typescript": "^5.0.0"
+    },
+    "peerDependencies": {
+        "vue": "^3.0.0"
+    },
+    "peerDependenciesMeta": {
+        "vue": {
+            "optional": true
+        }
+    }
+}
